@@ -8,7 +8,7 @@ public class practice{
             int b=sc.nextInt();
             int c=sc.nextInt();
             float d=(a+b+c)/3;
-            System.out.println("Average of 3 number:");
+            System.out.println("Average of number:");
             System.out.print(d);
             sc.close();
         }
